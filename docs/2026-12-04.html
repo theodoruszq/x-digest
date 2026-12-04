@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+  <title>Friday, December 4, 2026 · X Digest</title>
+  <meta name="description" content="Mitchell Hashimoto opens Rex to everyone; Anthropic ships Terraform provider for Claude agents; Bending Spoons cuts AI coding spend 90% with open models; OpenCode hits 1 quadrillion tokens; Paper shows AI agents build personal dossiers at 18x lower cost; BrainLLM EEG demo draws doubts; Memo robot works in real homes at 99.8% autonomy; Caltech protein circuits kill mutant-RAS cancer cells; US jobless claims fall to lowest since 1969 as November layoff announcements rise.">
+  <link rel="canonical" href="https://x-digest.theodoruszq.win/2026-12-04.html">
+  <link rel="icon" href="assets/favicon-32-v2.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/icon-v2.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon-v2.png" sizes="180x180">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="X Digest">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="application-name" content="X Digest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Friday, December 4, 2026 · X Digest">
+  <meta property="og:description" content="Mitchell Hashimoto opens Rex to everyone; Anthropic ships Terraform provider for Claude agents; Bending Spoons cuts AI coding spend 90% with open models; OpenCode hits 1 quadrillion tokens; Paper shows AI agents build personal dossiers at 18x lower cost; BrainLLM EEG demo draws doubts; Memo robot works in real homes at 99.8% autonomy; Caltech protein circuits kill mutant-RAS cancer cells; US jobless claims fall to lowest since 1969 as November layoff announcements rise.">
+  <meta property="og:url" content="https://x-digest.theodoruszq.win/2026-12-04.html">
+  <link rel="preload" href="assets/fonts/lato-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css?v=7bebcf2c">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('xdigest.theme');if(t)d.dataset.theme=t;if(localStorage.getItem('xdigest.zh')==='1')d.classList.add('show-zh');}catch(e){}})();</script>
+  <script src="assets/digest.js?v=7bebcf2c" defer></script>
+</head>
+<body class="page-day">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="toolbar"><a class="tool" href="today/">Today</a><span class="tool-sep" aria-hidden="true">/</span><a class="tool" href="https://theodoruszq.github.io/">About</a><span class="tool-sep" aria-hidden="true">/</span><button type="button" class="tool" data-toggle-theme><span data-theme-label>Dark</span></button></div>
+  <div class="site-shell">
+    <main id="main">
+      <div class="row">
+      <div class="rail"><a class="month-label" href="./#m2026-12" title="All days in 2026-12">2026-12</a></div>
+      <article class="col post day-page">
+        <header class="post-header">
+          <a class="back-link" href="./">← All days</a>
+          <h1>Friday, December 4, 2026</h1>
+          <ul class="summary-list lede"><li>Mitchell Hashimoto opens Rex to everyone; Anthropic ships Terraform provider for Claude agents</li><li>Bending Spoons cuts AI coding spend 90% with open models; OpenCode hits 1 quadrillion tokens</li><li>Paper shows AI agents build personal dossiers at 18x lower cost; BrainLLM EEG demo draws doubts</li><li>Memo robot works in real homes at 99.8% autonomy; Caltech protein circuits kill mutant-RAS cancer cells</li><li>US jobless claims fall to lowest since 1969 as November layoff announcements rise</li></ul>
+          <div class="post-tools"><p class="entry-meta">9 posts</p><button type="button" class="zh-switch" role="switch" aria-checked="false" data-toggle-zh aria-label="Chinese glosses and notes" title="Chinese glosses &amp; notes"><span class="zh-switch-label" lang="zh-Hans" aria-hidden="true">中文</span><span class="zh-switch-track" aria-hidden="true"><span class="zh-switch-knob"></span></span></button></div>
+        </header>
+        <div class="items">
+        <article class="item" id="p1">
+          <div class="item-num" aria-hidden="true">1</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/mitchellh/status/2128542537535365125" rel="noopener">Rex is now public: a free terminal that makes any remote machine feel like localhost</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/mitchellh">@mitchellh</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 8.4k</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/mitchellh/status/2128542537535365125" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T17:31:02Z" title="2026-12-03 17:31 UTC">Dec 3, 17:31 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/mitchellh/status/2128542537535365125"><p>Meet Rex, now publicly available. Make any machine in the world feel like <span class="g">localhost</span><span class="g-zh zh-only" lang="zh-Hans"><i>n.</i> 本机（自己的电脑）</span>. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows.</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> Mitchell Hashimoto 是 HashiCorp 联合创始人、终端 Ghostty 的作者，本站 11-17、11-26 介绍过 Rex 的演示，今天正式对所有人开放。据 @sysxplore 介绍，Rex 基于 Ghostty 的引擎 libghostty，免费、无需注册。同一天他还发帖（♥ 883）说同类工具 Herdr 不是敌人，市场够大，别被网上制造的“对立”分心。</p>
+          </div>
+        </article>
+        <article class="item" id="p2">
+          <div class="item-num" aria-hidden="true">2</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/ClaudeDevs/status/2128621163396088106" rel="noopener">Anthropic&#x27;s Terraform provider: manage Claude agents, workspaces and members as code</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/ClaudeDevs">@ClaudeDevs</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 3.2k</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/ClaudeDevs/status/2128621163396088106" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T22:43:27Z" title="2026-12-03 22:43 UTC">Dec 3, 22:43 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/ClaudeDevs/status/2128621163396088106"><p>The Anthropic Terraform provider is now in public beta.</p><p>Define Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> Terraform 是“基础设施即代码”工具：用配置文件描述服务器、权限等，改动前先 `terraform plan` 预览。现在 Claude 的 agent、技能、记忆库、密钥等也能这样管理，适合团队做审计和回滚。巧的是 Terraform 正是 Mitchell Hashimoto 做的，他调侃：“Luckily I made Terraform too. So it’s all promotion for me really.”</p>
+          </div>
+        </article>
+        <article class="item" id="p3">
+          <div class="item-num" aria-hidden="true">3</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/GergelyOrosz/status/2128597137369751901" rel="noopener">Gergely Orosz: Bending Spoons switched to open models — AI coding spend down 90% while usage grew 4x</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/GergelyOrosz">@GergelyOrosz</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 651</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/GergelyOrosz/status/2128597137369751901" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T21:07:59Z" title="2026-12-03 21:07 UTC">Dec 3, 21:07 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/GergelyOrosz/status/2128597137369751901"><p>If any dev claims “AI hype” that is driven by VC money or AI labs like Anthropic or OpenAI, just show them this:</p><p>Bending Spoons; Italian company; acquiring <span class="g">loss-making</span><span class="g-zh zh-only" lang="zh-Hans"><i>adj.</i> 亏损的</span> SaaS businesses to turn them profitable; use open models to cut their AI coding spend 90% while usage 📈 4x</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> Bending Spoons 以收购 Evernote、Vimeo 等产品后大幅精简、扭亏为盈出名。一家极度看重成本的公司都在大量用 AI 写代码，说明这不是纯炒作；而且开源模型已经便宜到能替代大部分闭源模型调用。数字来自 Orosz 转述，未见原始数据。</p>
+          </div>
+        </article>
+        <article class="item" id="p4">
+          <div class="item-num" aria-hidden="true">4</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/thdxr/status/2128629595322958105" rel="noopener">dax (OpenCode): &quot;we hit one quadrillion tokens in november&quot;</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/thdxr">@thdxr</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 568</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/thdxr/status/2128629595322958105" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T23:16:58Z" title="2026-12-03 23:16 UTC">Dec 3, 23:16 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/thdxr/status/2128629595322958105"><p>we hit one <span class="g">quadrillion</span><span class="g-zh zh-only" lang="zh-Hans"><i>n.</i> 千万亿（10 的 15 次方）</span> tokens in november</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> dax 是开源编程 agent OpenCode 的作者之一。一个月一千万亿 token，可见开源编程工具的用量已经非常大。数字为发帖人自报。</p>
+          </div>
+        </article>
+        <article class="item" id="p5">
+          <div class="item-num" aria-hidden="true">5</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/SimonLermenAI/status/2128573482417967556" rel="noopener">Paper: AI agents build personal dossiers on people — beating professional investigators at 18x lower cost</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/SimonLermenAI">@SimonLermenAI</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 183</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/SimonLermenAI/status/2128573482417967556" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T19:33:59Z" title="2026-12-03 19:33 UTC">Dec 3, 19:33 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/SimonLermenAI/status/2128573482417967556"><p>What could an AI investigator find about you? Our new paper “AI Agents Enable Mass Profiling” explores an emerging threat.</p><p>In one test, our agent beat professional investigators at 18x lower cost.</p><p>In another, 80% of participants found at least one AI <span class="g">dossier</span><span class="g-zh zh-only" lang="zh-Hans"><i>n.</i> 个人档案</span> finding “shocking”.</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> 记者 Dylan Matthews 转发评论（[链接](https://x.com/dylanmatt/status/2128580394329206868)，♥ 1.3k）：过去处理海量监控数据（监控录像、聊天记录、社交媒体）的能力有限，这限制了威权政府；AI agent 让大规模追踪个人变得容易得多。提醒：自己在网上公开的零散信息，被 AI 拼起来可能远比想象中多。</p>
+          </div>
+        </article>
+        <article class="item" id="p6">
+          <div class="item-num" aria-hidden="true">6</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/rahulchhabra07/status/2128574039757365249" rel="noopener">BrainLLM claims to read what people were thinking from EEG brain signals — critics call the demo vague</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/rahulchhabra07">@rahulchhabra07</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 2.3k</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/rahulchhabra07/status/2128574039757365249" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T19:36:12Z" title="2026-12-03 19:36 UTC">Dec 3, 19:36 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/rahulchhabra07/status/2128574039757365249"><p>today we launched BrainLLM.</p><p>it reads from someone’s brain signals (<span class="g">EEG</span><span class="g-zh zh-only" lang="zh-Hans"><i>n.</i> 脑电图</span>) and tells you what they were thinking.</p><p>we gave it EEG from 6 people. find out what they were thinking →</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> 这是创业公司的发布宣传，效果未经独立验证，只给了 6 个人的数据。有人直接批评（[链接](https://x.com/brianpdaley/status/2128589446899814888)，♥ 167）：“Total slop”，说演示太模糊，像在掩盖技术不行。看个热闹，别当真。</p>
+          </div>
+        </article>
+        <article class="item" id="p7">
+          <div class="item-num" aria-hidden="true">7</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/tonyzzhao/status/2128554320526537122" rel="noopener">Memo, a home robot, worked in homes it had never seen with 99.8% autonomy</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/tonyzzhao">@tonyzzhao</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 1.3k</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/tonyzzhao/status/2128554320526537122" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T18:17:51Z" title="2026-12-03 18:17 UTC">Dec 3, 18:17 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/tonyzzhao/status/2128554320526537122"><p>This fall, Memo became the first robot to enter real households and perform <span class="g">dexterous</span><span class="g-zh zh-only" lang="zh-Hans"><i>adj.</i> 灵巧的、需要手巧的</span> tasks with 99.8% <span class="g">autonomy</span><span class="g-zh zh-only" lang="zh-Hans"><i>n.</i> 自主（无需人遥控）</span>.</p><p>No post-training at deployment. No hardware failures to date.</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> Tony Zhao 是 Sunday Robotics 联合创始人（此前做过斯坦福的 ALOHA 机器人项目）。据 X 新闻汇总，Memo 在约 20 个陌生家庭里叠衣服等，开箱即用、不需要针对每家再训练。“第一个”“99.8%”是公司自己的说法。公司正在扩大家庭 Beta 测试。</p>
+          </div>
+        </article>
+        <article class="item" id="p8">
+          <div class="item-num" aria-hidden="true">8</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/ElowitzLab/status/2128574326605860867" rel="noopener">Caltech&#x27;s protein circuits sense the most common cancer gene and make the cell kill itself</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/ElowitzLab">@ElowitzLab</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 401</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/ElowitzLab/status/2128574326605860867" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T19:37:21Z" title="2026-12-03 19:37 UTC">Dec 3, 19:37 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/ElowitzLab/status/2128574326605860867"><p>Today in @sciencemagazine, we report a new generation of engineered protein circuits that selectively kill cells with mutant RAS, the most common human <span class="g">oncogene</span><span class="g-zh zh-only" lang="zh-Hans"><i>n.</i> 致癌基因</span>. … Rather than blocking oncogene activity, the therapeutic circuits sense the presence of the oncogene and respond by triggering cell death.</p><p>… their sense-kill mechanism makes them fundamentally less <span class="g">susceptible to</span><span class="g-zh zh-only" lang="zh-Hans">易受…影响</span> <span class="g">resistance</span><span class="g-zh zh-only" lang="zh-Hans"><i>n.</i> 耐药性</span>, which has remained the major limitation of targeted <span class="g">inhibitors</span><span class="g-zh zh-only" lang="zh-Hans"><i>n.</i> 抑制剂</span>.</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> 思路像写程序的 if-then：“如果检测到突变 RAS，就触发细胞凋亡”。传统药物是“堵住”致癌信号，癌细胞容易绕路产生耐药；这个方法直接让癌细胞自毁，留给它产生耐药的时间更少。Niko McCarty 的科普长帖（[链接](https://x.com/NikoMcCarty/status/2128587710055251983)）说，换一个识别模块就能对准别的突变，类似“即插即用”。目前还是实验室研究。</p>
+          </div>
+        </article>
+        <article class="item" id="p9">
+          <div class="item-num" aria-hidden="true">9</div>
+          <div class="item-body">
+            <h2 class="item-title"><a href="https://x.com/Polymarket/status/2128505225896169710" rel="noopener">US jobless claims plunge to 181,000 — the lowest since 1969</a></h2>
+            <p class="item-meta"><a class="handle" href="https://x.com/Polymarket">@Polymarket</a><span class="dot" aria-hidden="true">·</span><span class="likes"><span class="heart" aria-hidden="true">♥</span><span class="sr-only">Likes:</span> 8.9k</span><span class="dot" aria-hidden="true">·</span><a class="orig" href="https://x.com/Polymarket/status/2128505225896169710" rel="noopener">Original<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M5 2.25H3.5A1.75 1.75 0 0 0 1.75 4v4.5c0 .97.78 1.75 1.75 1.75H8A1.75 1.75 0 0 0 9.75 8.5V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M7 1.75h3.25V5M10.1 1.9 5.75 6.25" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="dot" aria-hidden="true">·</span><time class="ts" datetime="2026-12-03T15:02:46Z" title="2026-12-03 15:02 UTC">Dec 3, 15:02 UTC</time></p>
+            <blockquote class="quote" cite="https://x.com/Polymarket/status/2128505225896169710"><p>BREAKING: U.S. jobless claims plunge to 181,000, the lowest level since 1969.</p></blockquote><p class="note zh-only" lang="zh-Hans"><span aria-hidden="true">💡</span> 指首次申请失业救济的人数，低说明裁员少。据 @unusual_whales，比上周少 1 万，远低于预期的 19.5 万；数据赶上感恩节假期周，可能有季节因素。但同一天 Challenger 报告（[链接](https://x.com/DeItaone/status/2128446906707619905)）显示 11 月企业宣布裁员 75,321 人，是 2022 年以来最高的 11 月；Kalshi 称今年 21% 的裁员把 AI 列为原因（去年约 5%）。</p>
+          </div>
+        </article>
+        </div>
+        <nav class="pager" aria-label="Day navigation">
+          <a class="pager-prev" rel="prev" href="2026-12-03.html"><span class="pager-kicker">← Previous day</span><span class="pager-title">Thursday, December 3, 2026</span></a>
+          <span class="pager-next"></span>
+        </nav>
+      </article>
+      </div>
+      <div class="row">
+        <div class="rail"></div>
+        <footer class="col site-footer">
+          <p>Posts quoted from <a href="https://x.com">X</a>, updated twice a day.</p>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
